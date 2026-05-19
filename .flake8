@@ -1,0 +1,13 @@
+recursionlimit:5000
+
+# Python analysis
+select = E,W,F
+ignore = E501,W503
+
+# Maximum complexity
+max-complexity = 10
+
+# Per-file ignores
+per-file-ignores =
+    __init__.py:F401
+    src/app/main.py:E501
